@@ -1,0 +1,3 @@
+﻿  stl unord multi,set.cpp
+C:\Games\3mk\stl unord multi,set\stl unord multi,set\stl unord multi,set.cpp(15,32): warning C4101: 'it': unreferenced local variable
+  stl unord multi,set.vcxproj -> C:\Games\3mk\stl unord multi,set\x64\Debug\stl unord multi,set.exe
